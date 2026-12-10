@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/Home/phone%20shop.html",
+      "permanent": false
+    }
+  ]
+}
